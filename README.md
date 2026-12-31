@@ -1,6 +1,8 @@
 # Data Science & AI Engineer Portfolio
 
-A modern, dark-themed portfolio built with pure **HTML, CSS, and JavaScript**—zero build tools required. Double-click `index.html` to run locally, or deploy directly to GitHub Pages, Netlify, or Vercel.
+**Live Portfolio:** https://vaibhavjhaaa.github.io/
+
+A modern, dark-themed portfolio built with pure **HTML, CSS, and JavaScript**—zero build tools required. Double-click `index.html` to run locally, or view it live on GitHub Pages at [vaibhavjhaaa.github.io](https://vaibhavjhaaa.github.io/).
 
 ## Folder Structure
 
