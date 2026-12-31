@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Data Scientist & AI Engineer</title>
+  <meta name="description"
+    content="Personal portfolio showcasing Machine Learning, Generative AI, LLMs, and scalable MLOps projects." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Ambient Neural Background -->
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-brand" aria-label="Go to top">
+        <span class="brand-mark" id="nav-brand-mark">JAVA</span>
+        <span class="brand-text" id="nav-brand-name">Jha Vaibhav Adityanath</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="resume.html" class="btn btn-outline btn-sm" id="nav-resume-btn" target="_blank"
+          rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Resume</span>
+        </a>
+        <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+        <button type="button" class="mobile-toggle" id="mobile-menu-btn" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <div class="mobile-drawer-actions">
+          <a href="resume.html" class="btn btn-outline" id="mobile-resume-btn" target="_blank"
+            rel="noopener noreferrer">
+            Download / View CV
+          </a>
+          <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content reveal">
+            <div class="status-pill" id="hero-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="hero-status-text">Open to AI Engineer &amp; ML Roles</span>
+            </div>
+
+            <p class="hero-eyebrow mono">
+              <span class="accent-slash">//</span> Hello, I'm
+            </p>
+
+            <h1 class="hero-title">
+              <span id="hero-name" class="gradient-text">Aarav Sharma</span>
+            </h1>
+
+            <div class="hero-role-row">
+              <span class="role-prefix">Building</span>
+              <span class="typed-wrapper">
+                <span id="typed-role" class="typed-role">Production AI Systems</span>
+                <span class="typed-cursor" aria-hidden="true">|</span>
+              </span>
+            </div>
+
+            <p class="hero-tagline" id="hero-tagline"></p>
+
+            <div class="hero-cta-group">
+              <a href="#projects" class="btn btn-primary btn-lg">
+                <span>Explore Projects</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+              <a href="resume.html" class="btn btn-outline btn-lg" id="hero-resume-btn" target="_blank"
+                rel="noopener noreferrer">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                </svg>
+                <span>Resume / CV</span>
+              </a>
+              <a href="#contact" class="btn btn-ghost btn-lg">Let's Talk</a>
+            </div>
+
+            <div class="hero-socials" id="hero-socials" aria-label="Social links"></div>
+          </div>
+
+          <!-- Interactive AI Model Card Console -->
+          <div class="hero-console glass-card reveal" style="--delay: 120ms">
+            <div class="console-topbar">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="console-filename mono" id="console-title">model-card://ai-engineer</span>
+              <div class="console-tabs" role="tablist" aria-label="Profile Inspector">
+                <button type="button" class="console-tab active" data-tab="overview" role="tab" aria-selected="true">
+                  Overview
+                </button>
+                <button type="button" class="console-tab" data-tab="stack" role="tab" aria-selected="false">
+                  stack.json
+                </button>
+                <button type="button" class="console-tab" data-tab="terminal" role="tab" aria-selected="false">
+                  CLI
+                </button>
+              </div>
+            </div>
+
+            <div class="console-body">
+              <!-- Overview Panel -->
+              <div class="console-panel active" id="panel-overview" role="tabpanel">
+                <div class="model-header">
+                  <div class="avatar-ring" id="profile-avatar-box">
+                    <span class="avatar-initials" id="profile-initials">AS</span>
+                  </div>
+                  <div class="model-meta">
+                    <div class="model-badge-row">
+                      <span class="mini-badge badge-cyan">v2026.4</span>
+                      <span class="mini-badge badge-emerald">Inference Ready</span>
+                    </div>
+                    <h2 class="model-title" id="card-headline">Data Scientist &amp; AI Engineer</h2>
+                    <p class="model-sub" id="card-location">Bengaluru, India • Remote Friendly</p>
+                  </div>
+                </div>
+
+                <div class="telemetry-list" id="card-telemetry"></div>
+
+                <div class="focus-chips-wrap">
+                  <span class="telemetry-label mono">PRIMARY DOMAINS</span>
+                  <div class="focus-chips" id="card-domains"></div>
+                </div>
+              </div>
+
+              <!-- Stack JSON Panel -->
+              <div class="console-panel" id="panel-stack" role="tabpanel" hidden>
+                <pre class="code-block mono" id="console-json"></pre>
+              </div>
+
+              <!-- Interactive CLI Panel -->
+              <div class="console-panel" id="panel-terminal" role="tabpanel" hidden>
+                <div class="terminal-screen mono" id="terminal-output"></div>
+                <div class="terminal-prompts" aria-label="Quick terminal commands">
+                  <button type="button" class="prompt-chip mono" data-cmd="whoami">whoami</button>
+                  <button type="button" class="prompt-chip mono" data-cmd="skills">skills --top</button>
+                  <button type="button" class="prompt-chip mono" data-cmd="impact">impact --metrics</button>
+                  <button type="button" class="prompt-chip mono" data-cmd="contact">contact</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Impact Metrics Strip -->
+        <div class="stats-strip reveal" id="hero-stats" style="--delay: 200ms"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">01 // ABOUT ME</span>
+          <h2 class="section-title">Bridging Research &amp; Production AI</h2>
+          <p class="section-subtitle">
+            Turning raw, unstructured data and frontier models into reliable, measurable software systems.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card reveal">
+            <div class="about-bio" id="about-bio"></div>
+            <div class="about-highlights" id="about-highlights"></div>
+          </div>
+
+          <div class="pillars-stack" id="about-pillars"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">02 // SKILLS &amp; TECH STACK</span>
+          <h2 class="section-title">End-to-End AI Engineering Stack</h2>
+          <p class="section-subtitle">
+            From exploratory modeling and fine-tuning to distributed pipelines, evaluation, and low-latency deployment.
+          </p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker mono">03 // FEATURED PROJECTS</span>
+            <h2 class="section-title">Selected AI &amp; Data Systems</h2>
+            <p class="section-subtitle">
+              Real-world architectures built with rigorous evaluation, latency budgets, and reproducible pipelines.
+            </p>
+          </div>
+          <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter projects by domain"></div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">04 // EXPERIENCE &amp; EDUCATION</span>
+          <h2 class="section-title">Career Trajectory &amp; Credentials</h2>
+          <p class="section-subtitle">
+            Hands-on delivery across ML engineering, applied research, and cloud-native AI infrastructure.
+          </p>
+        </div>
+
+        <div class="career-grid">
+          <div class="career-column reveal">
+            <h3 class="career-heading">
+              <span class="heading-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                </svg>
+              </span>
+              Work Experience
+            </h3>
+            <div class="timeline" id="experience-timeline"></div>
+          </div>
+
+          <div class="career-column reveal" style="--delay: 120ms">
+            <h3 class="career-heading">
+              <span class="heading-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+              </span>
+              Education &amp; Certifications
+            </h3>
+            <div class="education-stack" id="education-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">05 // CONTACT</span>
+          <h2 class="section-title">Let's Build Something Intelligent</h2>
+          <p class="section-subtitle">
+            Looking for an AI Engineer, Data Scientist, or ML collaborator? Reach out directly or drop a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-col reveal">
+            <div class="glass-card contact-card">
+              <h3 class="contact-card-title">Direct Channels</h3>
+              <p class="contact-card-desc">
+                Open to full-time AI/ML roles, freelance LLM architecture consulting, and research collaborations.
+              </p>
+
+              <div class="email-box">
+                <div>
+                  <span class="email-label mono">EMAIL ADDRESS</span>
+                  <p class="email-value" id="contact-email">aarav.sharma.ai@example.com</p>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" id="copy-email-btn">
+                  Copy
+                </button>
+              </div>
+
+              <div class="social-grid" id="contact-socials"></div>
+
+              <div class="resume-callout">
+                <div>
+                  <p class="resume-callout-title">Prefer a quick PDF overview?</p>
+                  <p class="resume-callout-sub">ATS-friendly 1-page CV synced with this portfolio.</p>
+                </div>
+                <a href="resume.html" class="btn btn-primary btn-sm" id="contact-resume-btn" target="_blank"
+                  rel="noopener noreferrer">
+                  View / Save CV
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-col reveal" style="--delay: 120ms">
+            <form class="glass-card contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="sender-name">Your Name</label>
+                  <input type="text" id="sender-name" name="name" placeholder="e.g. Rohan Mehta" required
+                    autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="sender-email">Email Address</label>
+                  <input type="email" id="sender-email" name="email" placeholder="rohan@company.com" required
+                    autocomplete="email" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-topic">Topic</label>
+                <select id="sender-topic" name="topic">
+                  <option value="AI / ML Role Opportunity">AI / ML Role Opportunity</option>
+                  <option value="Consulting Project">Consulting Project</option>
+                  <option value="Open Source Collaboration">Open Source Collaboration</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-message">Message</label>
+                <textarea id="sender-message" name="message" rows="5"
+                  placeholder="Tell me about the problem, role, or timeline..." required></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-lg">
+                  <span>Open in Email Client</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13" />
+                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                  </svg>
+                </button>
+                <button type="button" class="btn btn-outline btn-lg" id="copy-message-btn">
+                  Copy Message
+                </button>
+              </div>
+              <p class="form-note" id="form-feedback" role="status" aria-live="polite">
+                No backend server required — opens your default email app or copies the formatted message.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-mark brand-mark-sm" id="footer-brand-mark">JAVA</span>
+        <span class="footer-copy">
+          &copy; <span id="footer-year">2026</span> <span id="footer-name">Jha Vaibhav Adityanath</span>. Crafted for
+          Data Science &amp; AI.
+        </span>
+      </div>
+      <div class="footer-right">
+        <span class="footer-tip mono">Tip: Edit <code>data.js</code> to personalize everything</span>
+        <a href="#hero" class="back-to-top" aria-label="Back to top">
+          <span>Top</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <polyline points="18 15 12 9 6 15" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Architecture Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal-dialog glass-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <div>
+          <span class="modal-category mono" id="modal-category">GenAI &amp; LLMs</span>
+          <h3 class="modal-title" id="modal-title">Project Title</h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
